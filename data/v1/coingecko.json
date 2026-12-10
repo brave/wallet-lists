@@ -2065,6 +2065,13 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/38058/large/icon.png?1717626867"
     },
+    "0x10dedcbc9601aec2a941edbb4d13fca7fc820f38": {
+      "name": "Extended",
+      "symbol": "XTEN",
+      "coingeckoId": "extended-2",
+      "decimals": 6,
+      "logo": "https://coin-images.coingecko.com/coins/images/102179927/large/extended.png?1793359432"
+    },
     "0x10ea9e5303670331bdddfa66a4cea47dae4fcf3b": {
       "name": "Session Token",
       "symbol": "SESH",
@@ -3591,6 +3598,13 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/102175666/large/AIQ.png?1787292203"
     },
+    "0x1d4fb9bfa1967be6ca74819e28b98c2aa5ae8b59": {
+      "name": "Neirei",
+      "symbol": "NEIREI",
+      "coingeckoId": "neirei",
+      "decimals": 9,
+      "logo": "https://coin-images.coingecko.com/coins/images/50238/large/NeiRei_Logo_200x200_TSP.png?1726675694"
+    },
     "0x1d71ffe68520ea660bf7ef453d02345dffd9775a": {
       "name": "wojak",
       "symbol": "WOJACK",
@@ -4808,13 +4822,6 @@
       "coingeckoId": "carrot-by-puffer",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/54106/large/CARROT__200x200.png?1739002309"
-    },
-    "0x283d480dfd6921055e9c335fc177bf8cb9c94184": {
-      "name": "VIX777",
-      "symbol": "VIX",
-      "coingeckoId": "vix777",
-      "decimals": 8,
-      "logo": "https://coin-images.coingecko.com/coins/images/50688/large/VIX777.png?1731813455"
     },
     "0x284b25d8f199125da962abc9ee6e6b1b6715cae3": {
       "name": "Snap: first space coin",
@@ -7518,13 +7525,6 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/102174983/large/dinari-logo-green-with-margin.png?1785402790"
     },
-    "0x4032d3076974b89238adfe61085ec57fc4522646": {
-      "name": "Invesco PHLX Semiconductor ETF (Ondo Tokenized)",
-      "symbol": "SOXQon",
-      "coingeckoId": "invesco-phlx-semiconductor-etf-ondo-tokenized",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/102173907/large/soxqon_160x160.png?1781494483"
-    },
     "0x404d3295c8b1c61662068db584125a7ebcc0d651": {
       "name": "Mambo",
       "symbol": "MAMBO",
@@ -7839,13 +7839,6 @@
       "coingeckoId": "reality-metaverse",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/29806/large/rltm.png?1696528735"
-    },
-    "0x423a63dfe8d82cd9c6568c92210aa537d8ef6885": {
-      "name": "Global X Copper Miners ETF (Ondo Tokenized ETF)",
-      "symbol": "COPXon",
-      "coingeckoId": "global-x-copper-miners-etf-ondo-tokenized-etf",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/71424/large/copxon_160x160.png?1767882136"
     },
     "0x423d42e505e64f99b6e277eb7ed324cc5606f139": {
       "name": "SPDR Gold Shares (Ondo Tokenized)",
@@ -10871,13 +10864,6 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/14554/large/img_circle_256x256.png?1696514237"
     },
-    "0x5a76a2830859c321a50937a22fde571fbf4810f3": {
-      "name": "BiniBit",
-      "symbol": "BINI",
-      "coingeckoId": "binibit",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/102172937/large/binibit_token_logo.png?1776930189"
-    },
     "0x5a858d94011566f7d53f92feb54aff9ee3785db1": {
       "name": "Fefe",
       "symbol": "FEFE",
@@ -12110,13 +12096,6 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/2117/large/YJUrRy7r_400x400.png?1696503083"
     },
-    "0x64d3c2817a22b78cacabe4baa2525065ebdf4012": {
-      "name": "RaidSharksBot",
-      "symbol": "SHARX",
-      "coingeckoId": "raidsharksbot",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/36056/large/raidsharkbot-brand-icon-light-circle-colored.png?1710404378"
-    },
     "0x64d3cae387405d91f7b0d91fb1d824a281719500": {
       "name": "GammaSwap",
       "symbol": "GS",
@@ -13034,13 +13013,6 @@
       "decimals": 9,
       "logo": "https://coin-images.coingecko.com/coins/images/22018/large/5HMWoFW0_400x400.jpg?1696521364"
     },
-    "0x6ae2a128cd07d672164ca9f2712ea737d198dd41": {
-      "name": "Goat Trading",
-      "symbol": "GOAT",
-      "coingeckoId": "goat-trading",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/35160/large/logo-light1.png?1707569994"
-    },
     "0x6aeb95f06cda84ca345c2de0f3b7f96923a44f4c": {
       "name": "Rentberry",
       "symbol": "BERRY",
@@ -13531,6 +13503,13 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/102175661/large/coingecko-aSKHY.png?1787279624"
     },
+    "0x6e8cbac353079ec3a31ae950961e6ade258cf597": {
+      "name": "Strive (Ondo Tokenized)",
+      "symbol": "ASSTon",
+      "coingeckoId": "strive-ondo-tokenized",
+      "decimals": 18,
+      "logo": "https://coin-images.coingecko.com/coins/images/102179933/large/asston.png?1793361245"
+    },
     "0x6e98e5401adcb0d76f4debfc3d794b3031f48790": {
       "name": "Aurix",
       "symbol": "AUR",
@@ -14006,6 +13985,13 @@
       "coingeckoId": "gamercoin",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/14714/large/ghx_icon.png?1696514385"
+    },
+    "0x72934cd27c70f69c55371ee5c744b27a758882e2": {
+      "name": "Saturn",
+      "symbol": "STRN",
+      "coingeckoId": "saturn",
+      "decimals": 18,
+      "logo": "https://coin-images.coingecko.com/coins/images/102180591/large/Frame_2147225000.png?1796787091"
     },
     "0x72953a5c32413614d24c29c84a66ae4b59581bbf": {
       "name": "CLever",
@@ -19173,13 +19159,6 @@
       "decimals": 9,
       "logo": "https://coin-images.coingecko.com/coins/images/38697/large/eoUalmm0_400x400_%281%29.jpg?1727290609"
     },
-    "0xa059b81568fee88791de88232e838465826cf419": {
-      "name": "THREE",
-      "symbol": "THREE",
-      "coingeckoId": "three",
-      "decimals": 9,
-      "logo": "https://coin-images.coingecko.com/coins/images/37486/large/THREE-FINAL-PP.png?1725387275"
-    },
     "0xa0769f7a8fc65e47de93797b4e21c073c117fc80": {
       "name": "Spiko EU T-Bills Money Market Fund",
       "symbol": "EUTBL",
@@ -20222,13 +20201,6 @@
       "coingeckoId": "auction",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/13860/large/1_KtgpRIJzuwfHe0Rl0avP_g.jpeg?1696513606"
-    },
-    "0xa9c2036ad7635bcf7710aae50c9c932d003ebeb4": {
-      "name": "AXION",
-      "symbol": "AXION",
-      "coingeckoId": "axion-3",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/102173634/large/axion.png?1780589598"
     },
     "0xa9d54f37ebb99f83b603cc95fc1a5f3907aaccfd": {
       "name": "Pikaboss",
@@ -27573,6 +27545,13 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/33224/large/Kekcoin_BTC.png?1701089230"
     },
+    "0xe9572938bcbf08adcee86fd12a7c0d08dc4ab841": {
+      "name": "Inscribe",
+      "symbol": "INS",
+      "coingeckoId": "inscribe",
+      "decimals": 18,
+      "logo": "https://coin-images.coingecko.com/coins/images/34960/large/nwb4N3Gx_400x400.jpg?1706788569"
+    },
     "0xe95ab205e333443d7970336d5fd827ef9ed97608": {
       "name": "TON xStock",
       "symbol": "TONXx",
@@ -28020,13 +27999,6 @@
       "coingeckoId": "bob-3",
       "decimals": 8,
       "logo": "https://coin-images.coingecko.com/coins/images/50202/large/bob-128.png?1726277750"
-    },
-    "0xecca809227d43b895754382f1fd871628d7e51fb": {
-      "name": "LanLan Cat",
-      "symbol": "LANLAN",
-      "coingeckoId": "lanlan-cat",
-      "decimals": 9,
-      "logo": "https://coin-images.coingecko.com/coins/images/56077/large/LanLan_Cat.png?1748434093"
     },
     "0xece811d35f79c4868a2b911e55d9aa0821399edf": {
       "name": "Generic USD",
@@ -28587,6 +28559,13 @@
       "coingeckoId": "daohaus",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/14551/large/jN3kkqke_400x400.png?1696514234"
+    },
+    "0xf23d43e95f75355ac13dba0b2bb027a6e88b8c8a": {
+      "name": "BJustCoin",
+      "symbol": "BJC",
+      "coingeckoId": "bjustcoin-2",
+      "decimals": 18,
+      "logo": "https://coin-images.coingecko.com/coins/images/102180628/large/BJC-token-200x200.png?1796843122"
     },
     "0xf25a149151033fcfaf069c1d007c3c2d2429be8e": {
       "name": "Scorpio Tankers (Ondo Tokenized)",
@@ -33354,13 +33333,6 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/102173558/large/3ij3Pfy9ZDtuBaMo.png?1780161683"
     },
-    "0x26ecb65d997cbff18fca447cb85f6af1175a22b0": {
-      "name": "Frenly",
-      "symbol": "FRENLY",
-      "coingeckoId": "frenly",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/70386/large/Frenly.jpg?1761791716"
-    },
     "0x26f1bb40ea88b46ceb21557dc0ffac7b7c0ad40f": {
       "name": "ALF",
       "symbol": "Alf",
@@ -34382,6 +34354,13 @@
       "coingeckoId": "tony-2",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/67120/large/tony-logo.jpg?1751808668"
+    },
+    "0x36c51c465f5f8f25dc201f0152357cca394d2510": {
+      "name": "Atlantis USD",
+      "symbol": "USDA",
+      "coingeckoId": "atlantis-usd",
+      "decimals": 8,
+      "logo": "https://coin-images.coingecko.com/coins/images/102180627/large/D106952C-D100-4330-B817-9D4378B45F0A.jpeg?1796820590"
     },
     "0x36e807119529e44d6f36ad5ce24aeb87a4529ba3": {
       "name": "Thesis",
@@ -39716,13 +39695,6 @@
       "coingeckoId": "hexar-ai",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/70440/large/3yru4fr6br8d812b0t3at721onfx.?1762075587"
-    },
-    "0x8d0e3818088277d981a6fd2839d5884fd88b40ca": {
-      "name": "Card Strategy",
-      "symbol": "CSTRAT",
-      "coingeckoId": "card-strategy",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/70330/large/android-chrome-192x192.png?1761586503"
     },
     "0x8d3419b9a18651f3926a205ee0b1acea1e7192de": {
       "name": "Law of Attraction",
@@ -46498,7 +46470,7 @@
       "symbol": "VANTA",
       "coingeckoId": "proprietary-trading-network",
       "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/66345/large/VantaPFP.png?1782772662"
+      "logo": "https://coin-images.coingecko.com/coins/images/66345/large/vanta-logo-200.png?1796777845"
     },
     "0xf1e9baa65d418a9025e1851dd2d37f1ad208bba3": {
       "name": "Ratspeak",
@@ -49463,13 +49435,6 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/102172476/large/gltron_160x160.png?1773506654"
     },
-    "0x15688f10470dfddcb4e2d60cd2acfd3ec418317a": {
-      "name": "Invesco PHLX Semiconductor ETF (Ondo Tokenized)",
-      "symbol": "SOXQon",
-      "coingeckoId": "invesco-phlx-semiconductor-etf-ondo-tokenized",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/102173907/large/soxqon_160x160.png?1781494483"
-    },
     "0x158734153f354cb326ee690c3d55f810dcb0fc90": {
       "name": "Vanguard Total Stock Market ETF (Ondo Tokenized)",
       "symbol": "VTIon",
@@ -52312,6 +52277,13 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/55634/large/Ticker_PEP__Company_Name_Pepsico__size_200x200_2x.png?1746862740"
     },
+    "0x36c51c465f5f8f25dc201f0152357cca394d2510": {
+      "name": "Atlantis USD",
+      "symbol": "USDA",
+      "coingeckoId": "atlantis-usd",
+      "decimals": 8,
+      "logo": "https://coin-images.coingecko.com/coins/images/102180627/large/D106952C-D100-4330-B817-9D4378B45F0A.jpeg?1796820590"
+    },
     "0x36dbcbca106353d49e1e0e8974492ffb862a0c92": {
       "name": "SafeMeme",
       "symbol": "SME",
@@ -52570,13 +52542,6 @@
       "coingeckoId": "pocoland",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/18293/large/poco.PNG?1696517785"
-    },
-    "0x395603b95d721084c1917affdd06d78e559fa94d": {
-      "name": "Savanna Survival",
-      "symbol": "SVSA",
-      "coingeckoId": "savanna-survival",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/70144/large/svsa.png?1760776048"
     },
     "0x39702843a6733932ec7ce0dde404e5a6dbd8c989": {
       "name": "Avail",
@@ -53410,6 +53375,13 @@
       "coingeckoId": "firsthare",
       "decimals": 9,
       "logo": "https://coin-images.coingecko.com/coins/images/22788/large/17453.png?1696522090"
+    },
+    "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777": {
+      "name": "Asian Lives Matter",
+      "symbol": "ALM",
+      "coingeckoId": "asian-lives-matter",
+      "decimals": 18,
+      "logo": "https://coin-images.coingecko.com/coins/images/102180581/large/ALM.png?1796779357"
     },
     "0x4374f26f0148a6331905edf4cd33b89d8eed78d1": {
       "name": "Yoshi.exchange",
@@ -56561,13 +56533,6 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/102173309/large/USDF_cg.png?1778947473"
     },
-    "0x605a27f7c21430a836d2a53fb13a46ab2b3652bd": {
-      "name": "AXION",
-      "symbol": "AXION",
-      "coingeckoId": "axion-3",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/102173634/large/axion.png?1780589598"
-    },
     "0x6067490d05f3cf2fdffc0e353b1f5fd6e5ccdf70": {
       "name": "Market Making Pro",
       "symbol": "MMPRO",
@@ -59340,13 +59305,6 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/54991/large/ChatGPT_Image_24_de_jul._de_2025__02_14_40_%281%29.png?1753820824"
     },
-    "0x7fa7df4996ac59f398476892cfb195ed38543520": {
-      "name": "WagyuSwap",
-      "symbol": "WAG",
-      "coingeckoId": "wagyuswap",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/18225/large/maoZ8h22_400x400.jpg?1696517722"
-    },
     "0x7fb4758cb0c617c0bab1baf80525fab958637777": {
       "name": "币恩宝",
       "symbol": "BNBO",
@@ -59451,6 +59409,13 @@
       "coingeckoId": "multiverse-capital",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/21172/large/mvc.PNG?1696520548"
+    },
+    "0x80d672ea969ea634345618312c8ccf4322f0675c": {
+      "name": "Strive (Ondo Tokenized)",
+      "symbol": "ASSTon",
+      "coingeckoId": "strive-ondo-tokenized",
+      "decimals": 18,
+      "logo": "https://coin-images.coingecko.com/coins/images/102179933/large/asston.png?1793361245"
     },
     "0x80dba9c32b7ab5445e482387a5522e24c0ba4c24": {
       "name": "extraDNA",
@@ -61734,6 +61699,13 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/30615/large/200px.png?1696529484"
     },
+    "0x9b0189b80c7041c98ce354531e039b8f0fa7258d": {
+      "name": "Saturn",
+      "symbol": "STRN",
+      "coingeckoId": "saturn",
+      "decimals": 18,
+      "logo": "https://coin-images.coingecko.com/coins/images/102180591/large/Frame_2147225000.png?1796787091"
+    },
     "0x9b152a4ce62d8157dc1d539021e9bca999124b0a": {
       "name": "Baby Myro",
       "symbol": "BabyMyro",
@@ -62104,6 +62076,13 @@
       "coingeckoId": "vanguard-energy-etf-ondo-tokenized",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/102173896/large/vdeon_160x160.png?1781494452"
+    },
+    "0x9e2a6bc92da5a3b073c753c31a18e4fbac09a471": {
+      "name": "STAMPY",
+      "symbol": "STAMPY",
+      "coingeckoId": "stampy",
+      "decimals": 18,
+      "logo": "https://coin-images.coingecko.com/coins/images/102180380/large/stampy-logo-256x256.png?1795265370"
     },
     "0x9e57e83ad79ac5312ba82940ba037ed30600e167": {
       "name": "Friend3",
@@ -68769,13 +68748,6 @@
       "decimals": 3,
       "logo": "https://coin-images.coingecko.com/coins/images/70913/large/ViFoxCoin.jpg?1764492572"
     },
-    "0xec93fe7ff4b09ca3ccafbc4cc9615e62be412780": {
-      "name": "Global X Copper Miners ETF (Ondo Tokenized ETF)",
-      "symbol": "COPXon",
-      "coingeckoId": "global-x-copper-miners-etf-ondo-tokenized-etf",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/71424/large/copxon_160x160.png?1767882136"
-    },
     "0xec9742f992acc615c4252060d896c845ca8fc086": {
       "name": "BRICS Chain",
       "symbol": "BRICS",
@@ -70238,13 +70210,6 @@
       "coingeckoId": "kla-ondo-tokenized",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/71437/large/klacon_160x160.png?1767889328"
-    },
-    "0xfc35bf79270bcad22ce7dd5651aa2435fce9b7c5": {
-      "name": "BOOKUSD Share",
-      "symbol": "BUSS",
-      "coingeckoId": "bookusd-share",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/66405/large/gold.png?1749369301"
     },
     "0xfc4f5a4d1452b8dc6c3cb745db15b29c00812b19": {
       "name": "Operon Origins",
@@ -73909,6 +73874,13 @@
       "decimals": 9,
       "logo": "https://coin-images.coingecko.com/coins/images/38088/large/giko200x200.jpg?1733344395"
     },
+    "3WYmcE3JC61otswaiD1nJw9zg8etxtrYWHRqsxm8ETCH": {
+      "name": "INSCRIBOOR",
+      "symbol": "INSCRIBOOR",
+      "coingeckoId": "inscriboor",
+      "decimals": 6,
+      "logo": "https://coin-images.coingecko.com/coins/images/102180590/large/5p1nmzlyriyov82ntv0k15voew12.?1796780984"
+    },
     "3We1AmjjZvNqvcL96zjyoQSNaWuejrbksaf7w4XXpump": {
       "name": "The animal within you",
       "symbol": "THERIAN",
@@ -75294,13 +75266,6 @@
       "coingeckoId": "suku",
       "decimals": 8,
       "logo": "https://coin-images.coingecko.com/coins/images/11969/large/suku-200.png?1696511828"
-    },
-    "4E3CrfKrPWmnE2kFrdeRKyiovpUWpUXHtqXpXzZZsxZ2": {
-      "name": "Noooomeme",
-      "symbol": "NOOOO",
-      "coingeckoId": "noooomeme",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/50271/large/NOOOO.png?1726762787"
     },
     "4ELGifwr2jHtEaFZUXXvQLAYiE6W5bvpWYZbJTRSpump": {
       "name": "Taitiko",
@@ -77766,13 +77731,6 @@
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/71490/large/VUQrDhUa_400x400.jpg?1767986039"
     },
-    "5X742twtV5sf8ZnSWSZ3WhxHgR9wmVeQmvzpnK7Gpump": {
-      "name": "4-(2-Aminoethyl)benzene-1,2-diol",
-      "symbol": "DOPAMINE",
-      "coingeckoId": "4-2-aminoethyl-benzene-1-2-diol",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/51873/large/resized_image_square.jpg?1732096311"
-    },
     "5XFYxNg16y2KmEZLARWCCktuiA5QGD8ihJXu5xHapump": {
       "name": "spinning frog",
       "symbol": "FROG",
@@ -78248,13 +78206,6 @@
       "coingeckoId": "catalyst-2",
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/102175797/large/gcsm6lcenabvmm7oaqhbv6qtzyec.?1787583413"
-    },
-    "5mXL4MPYzSgbKe74Ufpw3xgxtzPmch54wSdYUR4dxZSi": {
-      "name": "SleeperBot",
-      "symbol": "ZZZZ",
-      "coingeckoId": "sleeperbot",
-      "decimals": 9,
-      "logo": "https://coin-images.coingecko.com/coins/images/71342/large/Avatar_Dark_%282%29.png?1767439429"
     },
     "5mbK36SZ7J19An8jFochhQS4of8g6BwUjbeCSxBSoWdp": {
       "name": "michi [OLD]",
@@ -79824,13 +79775,6 @@
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/102174715/large/IMG_0613.jpeg?1784657095"
     },
-    "6ZUQAjQsAr3JQRRmbf5wXVgpCxD8vuq6jZGfRpTspump": {
-      "name": "i aped",
-      "symbol": "APED",
-      "coingeckoId": "i-aped",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/50703/large/photo_2024-10-11_14-20-29_%281%29.jpg?1728787505"
-    },
     "6ZaQ5yKKbUbNpocw9XaTQUzvsucTcDekofsqAvFRpump": {
       "name": "jeje",
       "symbol": "JEJE",
@@ -80916,13 +80860,6 @@
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/102179105/large/1002425570.jpg?1791189580"
     },
-    "78B31QV1rtyoe2EYvVNjBVjeowyrtcH5FPTE4tCypump": {
-      "name": "Openverse",
-      "symbol": "OPENVERSE",
-      "coingeckoId": "openverse",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/102173655/large/kz8koelet6duy40f4z84gw44t4wg.?1780734180"
-    },
     "78KiD7Y4rWuKQeyfnue9ayYNTzqxXvv2DK4bBj8Wbonk": {
       "name": "Bitcoin 2.0",
       "symbol": "BTC2",
@@ -81202,6 +81139,13 @@
       "coingeckoId": "cli-ai",
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/55715/large/Transparent_icon.png?1752577388"
+    },
+    "7GxATsNMnaC88vdwd2t3mwrFuQwwGvmYPrUQ4D6FotXk": {
+      "name": "Jupiter Lend JUPUSD",
+      "symbol": "JLJUPUSD",
+      "coingeckoId": "jl-jupusd",
+      "decimals": 6,
+      "logo": "https://coin-images.coingecko.com/coins/images/102171825/large/JUICED.png?1769882042"
     },
     "7H2k7iSHcAmZrXZ1wv9CWRzJbS19C3LZtEd71XRhjBLV": {
       "name": "KURO",
@@ -81517,13 +81461,6 @@
       "coingeckoId": "plankton-in-pain",
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/52669/large/Plankton_in_Pain.png?1734014974"
-    },
-    "7S2bVZJYAYQwN6iwwf2fMMWu15ajLveh2QDYhtJ3pump": {
-      "name": "Horny",
-      "symbol": "HORNY",
-      "coingeckoId": "horny-2",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/71520/large/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2026-01-10_212938795.png?1768197812"
     },
     "7S37Wv8v9BLQ7bCBTSmCgpCHEb7ae9ZVV7YGwDSepump": {
       "name": "SANTA HAT",
@@ -84941,13 +84878,6 @@
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/102175848/large/IMG_0831.jpeg?1787741676"
     },
-    "8yeMPJGVVJKRyXdsRBne4ncJekcC5Bd8MtTmJ4j7pump": {
-      "name": "VETTR AI",
-      "symbol": "VETTR",
-      "coingeckoId": "vettr-ai",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/70811/large/logo.jpg?1763966611"
-    },
     "8ymi88q5DtmdNTn2sPRNFkvMkszMHuLJ1e3RVdWjPa3s": {
       "name": "SolDoge",
       "symbol": "SDOGE",
@@ -88070,13 +88000,6 @@
       "decimals": 9,
       "logo": "https://coin-images.coingecko.com/coins/images/50199/large/1000180242.jpg?1779374647"
     },
-    "ASRNzwDpYWseimGQh3GootWLphpuMe3cUnpoH4mFbonk": {
-      "name": "Erha",
-      "symbol": "二哈",
-      "coingeckoId": "erha",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/68676/large/200%E2%9C%96%EF%B8%8F200.png?1756234892"
-    },
     "ASRRjA1R4RHVk5H9QKKm1jaQqMkxvv6nh5EypPrvwmxQ": {
       "name": "Assisterr AI",
       "symbol": "ASRR",
@@ -89272,7 +89195,7 @@
       "symbol": "JOBCOIN",
       "coingeckoId": "jobcoin-2",
       "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/55399/large/HjxdVuqu_400x400_%281%29.jpg?1745825800"
+      "logo": "https://coin-images.coingecko.com/coins/images/55399/large/jobcoin-icon-1500.png?1796777978"
     },
     "AywAYdNJnSLSXwKWYxDciPjqGRnwp4iZdQptuuQTpump": {
       "name": "michi",
@@ -90044,6 +89967,13 @@
       "decimals": 9,
       "logo": "https://coin-images.coingecko.com/coins/images/52131/large/Nero.png?1732620784"
     },
+    "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": {
+      "name": "OP_CAT",
+      "symbol": "OPCAT",
+      "coingeckoId": "op_cat",
+      "decimals": 6,
+      "logo": "https://coin-images.coingecko.com/coins/images/102180588/large/43ozp0v8acw3ydaaxbn1kufqpxks.?1796780521"
+    },
     "BJUP7hZoN8GFunH3ucrdBjuphyz2Ryg1R8pt3D4tm6wZ": {
       "name": "TINA",
       "symbol": "TINA",
@@ -90561,13 +90491,6 @@
       "coingeckoId": "rocky-the-rock",
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/39137/large/ROCKY.jpg?1720706260"
-    },
-    "BVLf4EqukZUKbnXkaDJgx7J15QfxCKkNtti7PksWsCQr": {
-      "name": "Vault Finance",
-      "symbol": "VFI",
-      "coingeckoId": "vault-finance",
-      "decimals": 9,
-      "logo": "https://coin-images.coingecko.com/coins/images/67522/large/VaultFi_Logo_%28200x200%29.png?1753081875"
     },
     "BVdL3WUxtxUD4vXRWwqChJLbGxvfzZjBGPp63Wtondo": {
       "name": "First Trust NASDAQ Cybersecurity ETF (Ondo Tokenized)",
@@ -92347,6 +92270,13 @@
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/52202/large/IMG_4080.jpg?1732734590"
     },
+    "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": {
+      "name": "Laura Sats",
+      "symbol": "LAURA",
+      "coingeckoId": "laura-sats",
+      "decimals": 6,
+      "logo": "https://coin-images.coingecko.com/coins/images/102180589/large/vgzo4jj1003zrnljxak69h49ihm1.?1796780658"
+    },
     "CEm2Fg6k1o9GKFnfzXqZyTE1UcfUw6dGt3Dsn37UHBwJ": {
       "name": "OneFinity",
       "symbol": "ONE",
@@ -93683,6 +93613,13 @@
       "coingeckoId": "coinpouch",
       "decimals": 9,
       "logo": "https://coin-images.coingecko.com/coins/images/69396/large/IMG_20250919_235537_475.png?1758442403"
+    },
+    "CoiNzDC8qN2NiBy4ExBPHyVRFNq8J3Pvubq4HurSiVNq": {
+      "name": "Coinbase (Backpack Securities)",
+      "symbol": "COIN",
+      "coingeckoId": "coinbase-global-backpack-securities",
+      "decimals": 6,
+      "logo": "https://coin-images.coingecko.com/coins/images/102174825/large/COIN.png?1785007469"
     },
     "CortexFv3fRcLKTgACr7aLqckGh5eP7TP3z9JHoKqMc6": {
       "name": "Cortex",
@@ -98955,13 +98892,6 @@
       "decimals": 9,
       "logo": "https://coin-images.coingecko.com/coins/images/102175770/large/stonkX.png?1787486460"
     },
-    "FFVcrc7wxCQ2HsxY6jhKNPwWUeKJsL472K28Vw16pump": {
-      "name": "Motion",
-      "symbol": "MOTION",
-      "coingeckoId": "motion-3",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/55410/large/motion.jpeg?1745850189"
-    },
     "FFXsbx4rPwM8CyKKZiPU3YS9xFFirww6QEzb6KCCpump": {
       "name": "ratomilton",
       "symbol": "MILTON",
@@ -101692,6 +101622,13 @@
       "decimals": 9,
       "logo": "https://coin-images.coingecko.com/coins/images/35832/large/A3QjTsho_400x400.jpg?1709888121"
     },
+    "GRLJyF6Mo2dtjMwresV58qC4CBAT5HxUbFRr8LVen7kH": {
+      "name": "Atlantis USD",
+      "symbol": "USDA",
+      "coingeckoId": "atlantis-usd",
+      "decimals": 7,
+      "logo": "https://coin-images.coingecko.com/coins/images/102180627/large/D106952C-D100-4330-B817-9D4378B45F0A.jpeg?1796820590"
+    },
     "GRNDYDpqwpCm6jVxpbh4xT5AM4r3p391qYsKTHqgaET2": {
       "name": "Grindr (Backpack Securities)",
       "symbol": "GRND",
@@ -101817,13 +101754,6 @@
       "coingeckoId": "elon-musk",
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/102173038/large/it83bl2tz51jxxxrr82ayd132wno.?1777434169"
-    },
-    "GUhVUdAgT2VPaDL9EtCTqBptX8ENrgs5WqR3c8EJpump": {
-      "name": "SolenceAi",
-      "symbol": "SAI",
-      "coingeckoId": "solenceai",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/70455/large/solenceai.png?1762082298"
     },
     "GUiVKWZvtNnc273wBRLEwMBxCoPffPvhRC2ghPySwAFZ": {
       "name": "Darwin",
@@ -107950,13 +107880,6 @@
       "decimals": 4,
       "logo": "https://coin-images.coingecko.com/coins/images/66838/large/photo_2025-05-29_19.39.02_%281%29.png?1750761367"
     },
-    "X7j77hTmjZJbepkXXBcsEapM8qNgdfihkFj6CZ5ondo": {
-      "name": "Global X Copper Miners ETF (Ondo Tokenized ETF)",
-      "symbol": "COPXON",
-      "coingeckoId": "global-x-copper-miners-etf-ondo-tokenized-etf",
-      "decimals": 9,
-      "logo": "https://coin-images.coingecko.com/coins/images/71424/large/copxon_160x160.png?1767882136"
-    },
     "XANDuUoVoUqniKkpcKhrxmvYJybpJvUxJLr21Gaj3Hx": {
       "name": "Xandeum",
       "symbol": "XAND",
@@ -110631,20 +110554,6 @@
       "decimals": 9,
       "logo": "https://coin-images.coingecko.com/coins/images/70868/large/infinex.png?1764322875"
     },
-    "io3eLhnjT1a94JpzAUMWKqwMYHZRwvtGXjkkXsPondo": {
-      "name": "Invesco PHLX Semiconductor ETF (Ondo Tokenized)",
-      "symbol": "SOXQON",
-      "coingeckoId": "invesco-phlx-semiconductor-etf-ondo-tokenized",
-      "decimals": 9,
-      "logo": "https://coin-images.coingecko.com/coins/images/102173907/large/soxqon_160x160.png?1781494483"
-    },
-    "iotEVVZLEywoTn1QdwNPddxPWszn3zFhEot3MfL9fns": {
-      "name": "Helium IOT",
-      "symbol": "IOT",
-      "coingeckoId": "helium-iot",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/29880/large/Iot_Icon.png?1696528805"
-    },
     "isRSJECP9yFPv9YejzGUdjzAGHbF2x5DpVeDqAiondo": {
       "name": "Direxion Daily Semi Bull 3X ETF (Ondo Tokenized)",
       "symbol": "SOXLON",
@@ -111919,6 +111828,13 @@
       "decimals": 8,
       "logo": "https://coin-images.coingecko.com/coins/images/102172474/large/non.png?1773501984"
     },
+    "qe2YvLAnZ2SjwQahVRPiaJPMWwemEZ9GFamxdeMondo": {
+      "name": "Strive (Ondo Tokenized)",
+      "symbol": "ASSTON",
+      "coingeckoId": "strive-ondo-tokenized",
+      "decimals": 9,
+      "logo": "https://coin-images.coingecko.com/coins/images/102179933/large/asston.png?1793361245"
+    },
     "qi2bq4ACHHk2d77XaNx1xUNC3axcQSCDYcpeZxZpump": {
       "name": "microcap gem",
       "symbol": "MCG",
@@ -111974,13 +111890,6 @@
       "coingeckoId": "united-states-dominant-peg",
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/66667/large/u6nn2ah3xmxq0gd70s6c2qvv22ey.?1750199974"
-    },
-    "reaaHQZfKRiL6U7CpjitAS2GAi88MpUbzyfSCkepump": {
-      "name": "MEMES IN BLACK",
-      "symbol": "MIB",
-      "coingeckoId": "memes-in-black",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/102173143/large/t2rl3f47uyc1hsee850pufz6w16i.?1778035622"
     },
     "remiG7sGaHWgrY7o6SXJW5CYi5A7kmKutyJz6x6hUsp": {
       "name": "remilio",
@@ -112205,13 +112114,6 @@
       "coingeckoId": "the-little-trencher-who-couldn-t",
       "decimals": 6,
       "logo": "https://coin-images.coingecko.com/coins/images/71725/large/IMG_0798.jpeg?1769079891"
-    },
-    "tGSHqcbojd4uSmirz9iXHvuRBBFwbHaDjSatbuupump": {
-      "name": "Chronoeffector",
-      "symbol": "CHRONOEFFE",
-      "coingeckoId": "chronoeffector",
-      "decimals": 6,
-      "logo": "https://coin-images.coingecko.com/coins/images/53228/large/CG_LOGO.png?1736089538"
     },
     "tSATdGGSLYBVCrm3pXiib8NmzKcB1iUdjRRseNGssxu": {
       "name": "Satoshi BTC Stablecoin",
@@ -119408,6 +119310,13 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/102174980/large/dinari-logo-green-with-margin.png?1785402779"
     },
+    "0x10dedcbc9601aec2a941edbb4d13fca7fc820f38": {
+      "name": "Extended",
+      "symbol": "XTEN",
+      "coingeckoId": "extended-2",
+      "decimals": 6,
+      "logo": "https://coin-images.coingecko.com/coins/images/102179927/large/extended.png?1793359432"
+    },
     "0x10ea9e5303670331bdddfa66a4cea47dae4fcf3b": {
       "name": "Session Token",
       "symbol": "SESH",
@@ -120108,6 +120017,13 @@
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/102177249/large/10e2e5ac541da7b3d1de1edeffec01aa.png?1789117297"
     },
+    "0x1f0b2ff35ed636f3e8f3b954f8f210edad92f582": {
+      "name": "Pershing Square Holdings, Ltd. Tokenized Stock (Reality)",
+      "symbol": "rPS",
+      "coingeckoId": "pershing-square-holdings-ltd-rstock",
+      "decimals": 18,
+      "logo": "https://coin-images.coingecko.com/coins/images/102178011/large/finnhub_logo20260911-1-nax9f3.png?1789121545"
+    },
     "0x1f30a22503f29bdbc6b9f05db68afe003eeffe83": {
       "name": "Listed Funds Trust Wahed FTSE USA Shariah ETF (Dinari Tokenized ETF)",
       "symbol": "HLAL",
@@ -120121,6 +120037,13 @@
       "coingeckoId": "apu-s-club",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/35986/large/200x200.png?1710308147"
+    },
+    "0x1fb0dd48d3194d3cee284027dbbf2d977405bdb1": {
+      "name": "Rentokil Initial plc Tokenized Stock (Reality)",
+      "symbol": "rRTO",
+      "coingeckoId": "rentokil-initial-plc-rstock",
+      "decimals": 18,
+      "logo": "https://coin-images.coingecko.com/coins/images/102177972/large/finnhub_logo20260911-1-qex9j2.png?1789121426"
     },
     "0x1fb46cbf4676ea2075d4aa8a380a7f002720f4d5": {
       "name": "Lamar Advertising Tokenized Stock (Reality)",
@@ -121395,13 +121318,6 @@
       "coingeckoId": "netflix-dinari-tokenized-stock",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/102174913/large/dinari-logo-green-with-margin.png?1785402541"
-    },
-    "0x3ad7d684839a14d61f7c6200bb07c42d86191c2a": {
-      "name": "GraniteShares ETF Trust GraniteShares 2x Short NVDA Daily ETF Tokenized Stock (Reality)",
-      "symbol": "rNVD",
-      "coingeckoId": "graniteshares-2x-short-nvda-daily-etf-rstock",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/102177537/large/24613960b50aaf8d803d77b0b1bc699b.png?1789118246"
     },
     "0x3b27f884eb50d138ef614852fa1a29c6cea2b560": {
       "name": "Coupang Tokenized Stock (Reality)",
@@ -130203,13 +130119,6 @@
       "coingeckoId": "checkdot",
       "decimals": 18,
       "logo": "https://coin-images.coingecko.com/coins/images/20370/large/token-200x200_%281%29.png?1696519781"
-    },
-    "0x0cd741f007b417088ca7f4392e8d6b49b4f7a975": {
-      "name": "Kingshit",
-      "symbol": "KINGSHIT",
-      "coingeckoId": "kingshit",
-      "decimals": 18,
-      "logo": "https://coin-images.coingecko.com/coins/images/35439/large/kingshit.png?1711553967"
     },
     "0x0d0325190a7f0d5c96c13c60f532dc3a47d4fdb1": {
       "name": "Teucrium Wheat Fund (Dinari Tokenized ETF)",
