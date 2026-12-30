@@ -192,8 +192,8 @@ importers:
   .:
     dependencies:
       '@solana-program/token':
-        specifier: 0.18.0
-        version: 0.18.0(@solana/kit@6.10.0(typescript@6.0.3))
+        specifier: 0.19.0
+        version: 0.19.0(@solana/kit@6.10.0(typescript@6.0.3))
       '@solana-program/token-2022':
         specifier: 0.21.0
         version: 0.21.0(@solana/kit@6.10.0(typescript@6.0.3))(@solana/sysvars@8.7.0(typescript@6.0.3))
@@ -602,8 +602,8 @@ packages:
       '@solana/zk-sdk':
         optional: true
 
-  '@solana-program/token@0.18.0':
-    resolution: {integrity: sha512-YNN13I4BxBnGPGk0NzP/LLQMCmJVdunbtgqjl7/Gfp1fDXQrKXh9df8xu+2ayNdvjGJYC4c9D5vZpVetHdyJaQ==}
+  '@solana-program/token@0.19.0':
+    resolution: {integrity: sha512-qvFbdMUNkMZCrb0h54Tsyz5BapmUq6KiGJXfUbaZA/FNhjKxwtwulFd/56jBJCGRAOJzDOxth8ZvvDW23Xfpjg==}
     peerDependencies:
       '@solana/kit': ^8.5.0
 
@@ -2042,7 +2042,7 @@ snapshots:
       '@solana/kit': 6.10.0(typescript@6.0.3)
       '@solana/sysvars': 8.7.0(typescript@6.0.3)
 
-  '@solana-program/token@0.18.0(@solana/kit@6.10.0(typescript@6.0.3))':
+  '@solana-program/token@0.19.0(@solana/kit@6.10.0(typescript@6.0.3))':
     dependencies:
       '@solana-program/system': 0.16.0(@solana/kit@6.10.0(typescript@6.0.3))
       '@solana/kit': 6.10.0(typescript@6.0.3)
