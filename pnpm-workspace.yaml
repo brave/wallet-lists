@@ -4,7 +4,7 @@ overrides:
   ws: '8.23.4'
   vite: '8.4.6'
   esbuild: '0.28.2'
-  minimatch: '11.0.28'
+  minimatch: '11.0.31'
 auditConfig:
   ignoreGhsas:
     # picomatch ReDoS, withdrawn by GitHub as not a vulnerability. npm's audit
