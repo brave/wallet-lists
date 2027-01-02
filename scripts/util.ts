@@ -152,16 +152,16 @@ export const generateMainnetTokenList = async (
 export const addSupportedCoinbaseTokens = async (rampTokens: RampTokenList): Promise<RampTokenList> => {
   const coinbaseApiUrl = 'https://api.exchange.coinbase.com/currencies';
 
-  const networkIdMap: Record<string, string> = {
-    ethereum: '0x1',
-    kava: '0x8ae',
-    solana: '0x65',
-    arbitrum: '0xa4b1',
-    optimism: '0xa',
-    ethereumclassic: '0x3d',
-    avacchain: '0xa86a',
-    polygon: '0x89',
-    celo: '0xa4ec',
+  const networks: Record<string, { chainId: string; nativeSymbols: string[] }> = {
+    ethereum: { chainId: '0x1', nativeSymbols: ['ETH'] },
+    kava: { chainId: '0x8ae', nativeSymbols: ['KAVA'] },
+    solana: { chainId: '0x65', nativeSymbols: ['SOL'] },
+    arbitrum: { chainId: '0xa4b1', nativeSymbols: ['ETH'] },
+    optimism: { chainId: '0xa', nativeSymbols: ['ETH'] },
+    ethereumclassic: { chainId: '0x3d', nativeSymbols: ['ETC'] },
+    avacchain: { chainId: '0xa86a', nativeSymbols: ['AVAX'] },
+    polygon: { chainId: '0x89', nativeSymbols: ['POL', 'MATIC'] },
+    celo: { chainId: '0xa4ec', nativeSymbols: ['CELO', 'CGLD'] },
   };
 
   const response = await fetch(coinbaseApiUrl);
@@ -180,14 +180,20 @@ export const addSupportedCoinbaseTokens = async (rampTokens: RampTokenList): Pro
     }
 
     for (const network of currency.supported_networks) {
-      const networkHexId = networkIdMap[network.id];
-      if (!networkHexId) {
+      const chain = networks[network.id];
+      if (!chain) {
         continue;
       }
 
-      const correspondingToken = tokenMap.get(
-        `${networkHexId}-${network.contract_address?.toLowerCase()}`,
-      );
+      // Coinbase uses both null and '' for native assets, but also omits
+      // contract addresses for some non-native currencies on the same chain.
+      const address = network.contract_address?.trim() ?? '';
+      if (!address && !chain.nativeSymbols.includes(currency.id)) {
+        continue;
+      }
+
+      const key = `${chain.chainId}-${address.toLowerCase()}`;
+      const correspondingToken = tokenMap.get(key);
 
       if (correspondingToken) {
         if (!correspondingToken.on_ramp_providers.includes('coinbase')) {
@@ -195,10 +201,10 @@ export const addSupportedCoinbaseTokens = async (rampTokens: RampTokenList): Pro
         }
       } else {
         const newToken: RampToken = {
-          contract_address: network.contract_address || '',
+          contract_address: address,
           name: currency.name,
           logo: '',
-          is_erc20: network.contract_address !== null,
+          is_erc20: address !== '',
           is_erc721: false,
           is_erc1155: false,
           is_nft: false,
@@ -207,15 +213,12 @@ export const addSupportedCoinbaseTokens = async (rampTokens: RampTokenList): Pro
           visible: true,
           token_id: '',
           coingecko_id: '',
-          chain_id: networkHexId,
+          chain_id: chain.chainId,
           coin: network.id === 'solana' ? 501 : 60,
           on_ramp_providers: ['coinbase'],
           off_ramp_providers: [],
         };
-        tokenMap.set(
-          `${networkHexId}-${network.contract_address?.toLowerCase()}`,
-          newToken,
-        );
+        tokenMap.set(key, newToken);
       }
     }
   }
