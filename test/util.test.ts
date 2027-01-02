@@ -1,6 +1,6 @@
 import { describe, test, expect, beforeEach, afterEach, vi } from 'vitest';
 
-import { generateMainnetTokenList } from '../scripts/util';
+import { addSupportedCoinbaseTokens, generateMainnetTokenList } from '../scripts/util';
 import fullContractMap from './fixtures/full-contract-map.json' with { type: 'json' };
 
 const BAT_ADDRESS = '0x0D8775F648430679A709E98d2b0Cb6250d2887EF';
@@ -112,5 +112,63 @@ describe('generateMainnetTokenList', () => {
     await expect(generateMainnetTokenList({})).rejects.toThrow(
       /Error fetching coin market data: 503/,
     );
+  });
+});
+
+describe('addSupportedCoinbaseTokens', () => {
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  const eth = {
+    chain_id: '0x1', coin: 60, contract_address: '', name: 'Ethereum', symbol: 'ETH',
+    decimals: 18, is_erc20: false, is_erc721: false, is_erc1155: false, is_nft: false,
+    visible: true, logo: '', token_id: '', coingecko_id: '',
+    on_ramp_providers: ['stripe'], off_ramp_providers: ['ramp'],
+  };
+
+  const currency = (id: string, network: string, address: string | null) => ({
+    id,
+    name: id,
+    supported_networks: [{ id: network, contract_address: address }],
+  });
+
+  test('merges null and empty native addresses without losing providers or metadata', async () => {
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue(Response.json([
+      currency('ETH', 'ethereum', null),
+      currency('ETH', 'ethereum', ''),
+    ]));
+
+    const result = await addSupportedCoinbaseTokens({ tokens: [structuredClone(eth)] });
+
+    expect(result.tokens).toEqual([{ ...eth, on_ramp_providers: ['stripe', 'coinbase'] }]);
+  });
+
+  test('does not treat unrelated currencies with missing addresses as native assets', async () => {
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue(Response.json([
+      currency('BTC', 'ethereum', ''),
+      currency('TGBP', 'ethereum', null),
+    ]));
+
+    const result = await addSupportedCoinbaseTokens({ tokens: [structuredClone(eth)] });
+
+    expect(result.tokens).toEqual([eth]);
+  });
+
+  test('keeps native assets on distinct chains and still matches contracts by address', async () => {
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue(Response.json([
+      currency('ETH', 'optimism', ''),
+      currency('ETC', 'ethereumclassic', null),
+      currency('USDC', 'ethereum', '0xabc'),
+    ]));
+    const usdc = { ...structuredClone(eth), contract_address: '0xAbC', is_erc20: true, symbol: 'USDC' };
+
+    const { tokens } = await addSupportedCoinbaseTokens({ tokens: [structuredClone(eth), usdc] });
+
+    expect(tokens).toHaveLength(4);
+    expect(tokens[0]).toEqual(eth);
+    expect(tokens[1].on_ramp_providers).toEqual(['stripe', 'coinbase']);
+    expect(tokens[2]).toMatchObject({ chain_id: '0xa', symbol: 'ETH', contract_address: '', is_erc20: false });
+    expect(tokens[3]).toMatchObject({ chain_id: '0x3d', symbol: 'ETC', contract_address: '', is_erc20: false });
   });
 });
