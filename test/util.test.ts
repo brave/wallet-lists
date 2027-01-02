@@ -148,6 +148,7 @@ describe('addSupportedCoinbaseTokens', () => {
     vi.spyOn(globalThis, 'fetch').mockResolvedValue(Response.json([
       currency('BTC', 'ethereum', ''),
       currency('TGBP', 'ethereum', null),
+      currency('OTHER', 'ethereum', '  '),
     ]));
 
     const result = await addSupportedCoinbaseTokens({ tokens: [structuredClone(eth)] });
@@ -158,17 +159,30 @@ describe('addSupportedCoinbaseTokens', () => {
   test('keeps native assets on distinct chains and still matches contracts by address', async () => {
     vi.spyOn(globalThis, 'fetch').mockResolvedValue(Response.json([
       currency('ETH', 'optimism', ''),
+      currency('ETH', 'optimism', null),
       currency('ETC', 'ethereumclassic', null),
       currency('USDC', 'ethereum', '0xabc'),
+      currency('CT', 'ethereum', '0xDeF '),
     ]));
     const usdc = { ...structuredClone(eth), contract_address: '0xAbC', is_erc20: true, symbol: 'USDC' };
 
     const { tokens } = await addSupportedCoinbaseTokens({ tokens: [structuredClone(eth), usdc] });
 
-    expect(tokens).toHaveLength(4);
+    expect(tokens).toHaveLength(5);
     expect(tokens[0]).toEqual(eth);
     expect(tokens[1].on_ramp_providers).toEqual(['stripe', 'coinbase']);
     expect(tokens[2]).toMatchObject({ chain_id: '0xa', symbol: 'ETH', contract_address: '', is_erc20: false });
     expect(tokens[3]).toMatchObject({ chain_id: '0x3d', symbol: 'ETC', contract_address: '', is_erc20: false });
+    expect(tokens[4]).toMatchObject({ chain_id: '0x1', symbol: 'CT', contract_address: '0xDeF', is_erc20: true });
+  });
+
+  test('recognizes Coinbase native ticker aliases on Polygon and Celo', async () => {
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue(Response.json([
+      currency('MATIC', 'polygon', ''),
+      currency('CGLD', 'celo', null),
+    ]));
+    const { tokens } = await addSupportedCoinbaseTokens({ tokens: [] });
+
+    expect(tokens.map(token => token.symbol)).toEqual(['MATIC', 'CGLD']);
   });
 });

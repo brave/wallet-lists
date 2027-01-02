@@ -152,16 +152,16 @@ export const generateMainnetTokenList = async (
 export const addSupportedCoinbaseTokens = async (rampTokens: RampTokenList): Promise<RampTokenList> => {
   const coinbaseApiUrl = 'https://api.exchange.coinbase.com/currencies';
 
-  const networks: Record<string, { chainId: string; nativeSymbol: string }> = {
-    ethereum: { chainId: '0x1', nativeSymbol: 'ETH' },
-    kava: { chainId: '0x8ae', nativeSymbol: 'KAVA' },
-    solana: { chainId: '0x65', nativeSymbol: 'SOL' },
-    arbitrum: { chainId: '0xa4b1', nativeSymbol: 'ETH' },
-    optimism: { chainId: '0xa', nativeSymbol: 'ETH' },
-    ethereumclassic: { chainId: '0x3d', nativeSymbol: 'ETC' },
-    avacchain: { chainId: '0xa86a', nativeSymbol: 'AVAX' },
-    polygon: { chainId: '0x89', nativeSymbol: 'POL' },
-    celo: { chainId: '0xa4ec', nativeSymbol: 'CELO' },
+  const networks: Record<string, { chainId: string; nativeSymbols: string[] }> = {
+    ethereum: { chainId: '0x1', nativeSymbols: ['ETH'] },
+    kava: { chainId: '0x8ae', nativeSymbols: ['KAVA'] },
+    solana: { chainId: '0x65', nativeSymbols: ['SOL'] },
+    arbitrum: { chainId: '0xa4b1', nativeSymbols: ['ETH'] },
+    optimism: { chainId: '0xa', nativeSymbols: ['ETH'] },
+    ethereumclassic: { chainId: '0x3d', nativeSymbols: ['ETC'] },
+    avacchain: { chainId: '0xa86a', nativeSymbols: ['AVAX'] },
+    polygon: { chainId: '0x89', nativeSymbols: ['POL', 'MATIC'] },
+    celo: { chainId: '0xa4ec', nativeSymbols: ['CELO', 'CGLD'] },
   };
 
   const response = await fetch(coinbaseApiUrl);
@@ -187,8 +187,8 @@ export const addSupportedCoinbaseTokens = async (rampTokens: RampTokenList): Pro
 
       // Coinbase uses both null and '' for native assets, but also omits
       // contract addresses for some non-native currencies on the same chain.
-      const address = network.contract_address ?? '';
-      if (!address && currency.id !== chain.nativeSymbol) {
+      const address = network.contract_address?.trim() ?? '';
+      if (!address && !chain.nativeSymbols.includes(currency.id)) {
         continue;
       }
 
